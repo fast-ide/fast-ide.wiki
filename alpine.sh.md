@@ -18,10 +18,7 @@ apk add --no-cache \
 
 apk add --no-cache gcc python3-dev libc-dev
 
-pip3 install pynvim
-pip3 install git-plus
+pip3 install pynvim git-plus
 
 apk del gcc python3-dev libc-dev
-
-rm -rf /var/cache/apk/
 ```
