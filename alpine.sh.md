@@ -7,6 +7,8 @@ apk add --no-cache \
         jq \
         ncdu \
         neovim \
+        nodejs \
+        npm \
         python3 \
         tig \
         tmux \
