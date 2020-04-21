@@ -33,6 +33,9 @@ tar -xf fpp.0.8.2.tar.gz && \
 mv fpp src /usr/bin/ && \
 rm -rf fpp.0.8.2.tar.gz
 
+npm install -g diff-so-fancy \
+               gtop
+
 export USER=root
 export SHELL=/bin/zsh
 
