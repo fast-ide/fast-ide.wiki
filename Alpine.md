@@ -4,6 +4,7 @@ apk add --no-cache \
         curl \
         ctags \
         fzf \
+        gcc \
         git \
         jq \
         ncdu \
@@ -17,11 +18,11 @@ apk add --no-cache \
         zsh \
         zsh-vcs
 
-apk add --no-cache gcc python3-dev libc-dev
+apk add --no-cache python3-dev libc-dev
 
 pip3 install pynvim git-plus
 
-apk del gcc python3-dev libc-dev
+apk del python3-dev libc-dev
 
 wget https://github.com/gokcehan/lf/releases/download/r14/lf-linux-amd64.tar.gz && \
 tar -xf lf-linux-amd64.tar.gz && \
@@ -55,4 +56,8 @@ cp configs/lsp.vim $HOME/.config/nvim/
 
 zsh -c "source $HOME/.zshrc"
 nvim -S $HOME/.config/nvim/snapshot.vim +qa --headless
+```
+
+```
+FROM golang:1.14-alpine
 ```
