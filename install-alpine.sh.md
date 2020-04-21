@@ -4,6 +4,7 @@ apk add --no-cache \
         curl \
         ctags \
         fzf \
+        git \
         jq \
         ncdu \
         neovim \
