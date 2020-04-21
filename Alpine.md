@@ -1,12 +1,15 @@
 ```sh
 apk add --no-cache \
         ack \
+        bash \
+        cmake \
         curl \
         ctags \
         fzf \
         gcc \
         git \
         jq \
+        make \
         ncdu \
         neovim \
         nodejs \
@@ -17,6 +20,8 @@ apk add --no-cache \
         tree \
         zsh \
         zsh-vcs
+
+ln -s /usr/bin/python3 /usr/bin/python
 
 apk add --no-cache python3-dev libc-dev
 
