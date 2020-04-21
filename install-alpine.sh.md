@@ -35,4 +35,21 @@ rm -rf fpp.0.8.2.tar.gz
 
 export USER=root
 export SHELL=/bin/zsh
+
+git clone https://github.com/fast-ide/fast-ide
+cd fast-ide
+
+cp configs/.ackignore $HOME/
+cp configs/.gitconfig $HOME/
+cp configs/.tmux.conf $HOME/
+cp configs/.zshrc $HOME/
+
+mkdir -p $HOME/.config/nvim/
+
+cp configs/init.vim $HOME/.config/nvim/
+cp configs/snapshot.vim $HOME/.config/nvim/
+cp configs/lsp.vim $HOME/.config/nvim/
+
+zsh -c "source $HOME/.zshrc"
+nvim -S $HOME/.config/nvim/snapshot.vim +qa --headless
 ```
