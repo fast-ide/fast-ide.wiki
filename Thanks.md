@@ -1,4 +1,4 @@
-## soft:
+## soft
 - neovim
 - zsh-users/zsh
 - tmux
@@ -93,5 +93,5 @@ zsh-plugins:
 - trapd00r/vimcat
 - facebook/PathPicker
 
-## services:
+## services
 - github
