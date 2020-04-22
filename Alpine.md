@@ -39,6 +39,10 @@ tar -xf fpp.0.8.2.tar.gz && \
 mv fpp src /usr/bin/ && \
 rm -rf fpp.0.8.2.tar.gz
 
+git clone https://github.com/trapd00r/vimcat
+cd vimcat && cp vimcat /usr/bin
+cd .. && rm -rf vimcat
+
 npm install -g diff-so-fancy \
                gtop
 
